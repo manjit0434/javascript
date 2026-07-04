@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div>
+        <h1 id="myid">Heloop</h1>
+    </div>
+
+    <script>
+        var p=document.getElementById("myid")
+
+        console.log(p.parentNode)
+        document.write(p.parentNode)
+        console.log(p.parentElement)
+        console.log(p.firstChild.parentElement)
+        document.write(p.firstChild.parentElement)
+        document.write(p.firstChild.parentNode)
+        document.write(p.firstChild)
+        console.log(p.firstChild)
+    </script>
+</body>
+</html>

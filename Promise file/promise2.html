@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Welcome to promise</h1>
+
+    <script>
+
+        const mypromise=new Promise((resolve,reject)=>
+        {
+            var ok=true
+            var n=false
+            if(n)
+        {
+            resolve("promise resole")
+        }
+        else
+        {
+            reject("reject promise")
+        }
+        })
+        .then((data)=>
+        {
+            document.write(data)
+            console.log(data)
+        })
+        .catch((error)=>
+        {
+            document.write(error)
+            console.log(error)
+        })
+    </script>
+</body>
+</html>

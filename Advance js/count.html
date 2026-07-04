@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Welcome Bihar </h1>
+
+    <h1 id="btn"></h1>
+    <button id="plus">plus</button>
+    <button id="minus">minus</button>
+
+    <script>
+       var count=0;
+        document.getElementById("plus").addEventListener("click",function()
+    {
+        count++
+        document.getElementById("btn").innerText=count
+    })
+
+    document.getElementById("minus").addEventListener("click",function()
+    {
+        count--;
+        document.getElementById("btn").innerText=count
+
+    })
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="myid">
+        <h1>we are learing javascript</h1>
+        <h1>i am h1</h1>
+    </div>
+    
+    <script>
+              //creating node
+              var nenode=document.createElement("h2")
+              //creating text node
+              var nTnode=document.createTextNode("text by js")
+              //creating comment
+              var cnode=document.createComment("hello comment")
+              //append node and textnode
+                nenode.appendChild(nTnode)
+
+                console.log(nenode)
+              //append node and text node
+
+              var target=document.getElementById("myid")
+
+               target.appendChild(nenode)
+
+
+ 
+    </script>
+</body>
+</html>

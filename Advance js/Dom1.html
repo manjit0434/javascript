@@ -1,0 +1,70 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Welcome Bihar</h1>
+
+    <button onclick="show()">Click</button>
+    <h1 id="myid">welcome bihar</h1>
+    <h1 id="myid1">Welcome Bihar</h1>
+    <button  onclick="color()" ondblclick="blue()">change color</button>
+    <button onclick="blue()">change</button>
+    <script>
+
+        function show()
+        {
+            console.log("show")
+
+        }
+         
+        function color()
+        {
+            var a=document.getElementById("myid").style.color="red"
+
+            console.log(a)
+        }
+        function blue()
+        {
+            document.getElementById("myid1").style.color="blue"
+        }
+    </script>
+    
+</body>
+</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome bihar</h1>
+
+    <h1 id="plus">Count=</h1>
+    <button id="btn">count up</button>
+    <button id="btn1">Count down</button>
+
+
+    <script>
+      
+       var count=1
+      document.getElementById("btn").addEventListener("click" ,function(){
+ 
+        count++;
+
+        document.getElementById("plus").innerText=count
+       })
+       document.getElementById("btn1").addEventListener("click",function(){
+        count--
+        document.getElementById("plus").innerText=count
+       })
+    </script>
+</body>
+</html>

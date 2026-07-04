@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1 id="myid">We are learning js</h1>
+
+    <ul id="myul">
+        <li id="myli">JS</li>
+        <li>WW</li>
+        <li id="myil1">Python</li>
+    </ul>
+
+    <script>
+/*
+        var myid=document.getElementById("myid")
+        var nnode=document.createElement("h2")
+        var nodtext=document.createTextNode("we insert element")
+        var txt=nnode.appendChild(nodtext)
+
+        console.log(myid)*/
+      var myul=document.getElementById("myul")
+      var myli=document.getElementById("myli")
+      var myli1=document.getElementById("myli1")
+     myul.insertBefore(myli,myli1)
+    </script> 
+</body>
+</html>

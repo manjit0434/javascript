@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        fetch("text1.json")
+        .then((Respone)=>Respone.json())
+        .then((Result)=>
+        {
+            document.write("Name:" + Result.Name+"<br>")
+             document.write("Age:"+Result.Age+"<br>")
+            document.write("Mobile no:"+Result.Mobile+"<br>")
+        })
+        .catch((error)=>
+        {
+            document.write("Data Error")
+        })
+    </script>
+    
+</body>
+</html>

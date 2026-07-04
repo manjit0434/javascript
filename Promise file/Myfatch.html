@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="mypost()">Post data</button>
+    <button onclick="myudate()">update</button>
+    <button onclick="mypatch()">patch</button>
+    <button onclick="mydelet()">delet</button>
+
+    <script>
+        function mypost()
+        {
+                  fetch("http://localhost:3000/myfatch",
+                    {
+                        method:"POST",
+                        headers:
+                        {
+                            "content-Type":"application/json"
+                        },
+                        body:JSON.stringify({
+                            id:1,
+                            Name:"manjit"
+                
+                        })
+                    }
+                  ).then((Res)=>Res.json())
+                  .then((Data)=>{console.log(Data.Id)})
+        }
+
+        function myudate()
+        {
+            fetch("http://localhost:3000/myfatch/L5joaiH80VI",
+            {
+                method:"PUT",
+                headers:
+                {
+                    "Content-Type":"application/json"
+                },
+                body:JSON.stringify({
+                    id:3,
+                    Name:"Sona",
+                }),
+            }).then((Res)=>Res.json())
+            .then((data)=>{console.log(data.Name)
+                console.log(data)
+                return
+            })
+        }
+
+        function mypatch()
+        {
+            fetch("http://localhost:3000/myfatch")
+            .then((Res)=>Res.json())
+            .then((data)=>
+            {
+                let userid=data[0].id;
+               // console.log(userid)
+                fetch(`http://localhost:3000/myfatch/${userid}`,
+                {
+                    method:"PATCH",
+                    headers:
+                    {
+                        "Content-Type":"application/json"
+                    },
+                    body:JSON.stringify({Name:"Sona"})
+                })
+            })
+            .then((R)=>R.json())
+            .then((data)=>{console.log("Patch:"+data)})
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!--//Document object manupolation method -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="myid">hello</h1>
+  <h1 class="class">hello class</h1>
+
+
+    <script>
+         // select id
+        var d=document.getElementById("myid")
+        console.log(d)
+       // selcet class 
+       var cls=document.getElementsByClassName("class")
+
+       console.log(cls)
+        
+
+       //change text
+       var change=document.getElementById("myid").innerText="Manjit"
+        console.log(change)
+       // change html
+       var changehtml=document.getElementById("myid").innerHTML="<h1>hello html</h1>"
+
+       console.log(changehtml)
+
+       // change css
+
+       var cs=document.getElementById("myid").style.color="red"
+
+       console.log(cs)
+     
+       // get attribute
+
+       var ar=document.getElementById("myid").getAttribute
+
+       console.log(ar)
+       // setatribute
+
+       var set=document.getElementById("myid")
+
+       console.log(set.setAttribute("id","newid"))
+       // remove text
+
+       var rem=document.getElementById("").remove()
+       console.log()
+    </script>
+    
+</body>
+</html>

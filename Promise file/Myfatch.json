@@ -1,0 +1,17 @@
+{
+  "myfatch": [
+    {
+      "id": "7pasU9xPVXo",
+      "Name": "manjit"
+    },
+    {
+      "id": "alGyg1UesqE",
+      "Name": "manjit"
+    },
+    {
+      "id": "zbO4RoX2Qp0",
+      "Name": "manjit"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="myid">Hellow you are learning js</h1>
+
+    <script>
+
+        var Mypromise=new Promise((Resolve,Reject)=>
+        {
+
+            var ok=true;
+
+            if(ok==true)
+        {
+            Resolve("Promise is success")
+        }
+
+        else
+        {
+            Reject("Error loaging data")
+        }
+        })
+
+        Mypromise.then((Result)=>
+        {
+            document.write(Result)
+        })
+        .catch((error)=>
+        {
+            document.write(error)
+        });
+    </script>
+    
+</body>
+</html>
